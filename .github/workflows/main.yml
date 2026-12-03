@@ -54,6 +54,13 @@ jobs:
 
         run: mvn --batch-mode --no-transfer-progress clean package
 
+       
+
+      - name: Run Hello World Program
+        run: java -cp target/classes com.example.HelloWorld
+
+      
+
  
 
       - name: Upload generated JAR
